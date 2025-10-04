@@ -36,5 +36,16 @@ void invertirArreglo (int *arr, int size){
          printf("%d", *(p - i));
     }
 }
+
+int cuentasPares (int *arr, int size){
+     int conteo = 0;
+
+     for (int i = 0; i < size; i++){
+        if(*(arr + i) % 2 == 0){
+            conteo++;
+        }
+     }
+     return conteo;
+}
    
     
