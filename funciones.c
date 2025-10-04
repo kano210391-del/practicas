@@ -18,3 +18,14 @@ void swap (int *a, int *b){
     *b = temp;
 
 }
+
+int longitudCadena (char *cadena){
+    int longitud = 0;
+    while(*cadena != '\0'){     
+        longitud++;
+        cadena++;
+    }
+    return longitud;
+}
+   
+    
